@@ -65,7 +65,7 @@ Accelerometer - $8
 
 **Total Cost - $42**
 
-** Hours Completed**
+**Hours Completed**
 
  Haoran Xu - 15
 
