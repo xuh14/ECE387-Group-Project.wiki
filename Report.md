@@ -51,16 +51,18 @@ The 16x2 Liquid Crystal Display is used to display various amount of information
 Lastly, a single LED is used and will blink when the user has passed the upper bound of the exercise motion and completed a repetition.
 
 
-**Cost**
+**Cost**                         ** Hours Completed**
 
-Arduino Uno - $12
+Arduino Uno - $12                Haoran Xu - 15
 
-Ultrasonic Sensor - $5
+Ultrasonic Sensor - $5           Greg Pope - 15
 
-Accelerometer - $8
+Accelerometer - $8               Xu Zhuo - 15
 
-4x4 Matrix Keypad - $6
+4x4 Matrix Keypad - $6         **  Total - 45 hours**
 
 16x2 LCD Display - $10
 
 **Total Cost - $42**
+
+
