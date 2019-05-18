@@ -37,3 +37,9 @@ The main piece of equipment for this project in which the most information is dr
 Within our project, the accelerometer is used in order calculate the time difference between when the user starts a rep versus when the rep is completed. This information is continually incremented in order to get an idea of how long it took the user to complete the sets. If the user is struggling to match the counts of the buzzer with the actual completed reps, the accelerometer will know this from a decrease in acceleration and an increase in the time required to complete the exercise. This time difference information allows us to create a letter based grade for the user once his or her sets are finished.
 
 ![](https://www.makerfabs.com/image/cache/makerfabs/3-Axis%20Digital%20Accelerometer-%20ADXL346/3-Axis%20Digital%20Accelerometer-%20ADXL346_1-1000x750.JPG)
+
+3.) Keypad
+
+A 4x4 Matrix Keypad is the main form of user input for this project. When the user calibrates the upper and lower bounds for the exercise, the keypad is used to select the type of exercise(Strength, Hypertrophy, or Endurance), select the number of sets, and confirm them. The user can enter from 0-9 sets for each type of exercise.
+
+![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/3/8/3844-01_1.jpg)
