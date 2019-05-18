@@ -43,3 +43,10 @@ Within our project, the accelerometer is used in order calculate the time differ
 A 4x4 Matrix Keypad is the main form of user input for this project. When the user calibrates the upper and lower bounds for the exercise, the keypad is used to select the type of exercise(Strength, Hypertrophy, or Endurance), select the number of sets, and confirm them. The user can enter from 0-9 sets for each type of exercise.
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/3/8/3844-01_1.jpg)
+
+4.) LCD Display
+
+The 16x2 Liquid Crystal Display is used to display various amount of information to the user before, during, and after the workout. The LCD is responsible for telling the user when to calibrate the upper and lower bounds, showing the types of workouts and the number of sets, as well as the letter grade after the workout has been completed.
+
+![](https://cdn.itead.cc/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/im120424005_1.jpg)
+
