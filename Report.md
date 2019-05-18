@@ -73,5 +73,5 @@ Accelerometer - $8
 
  Xu Zhuo - 15
 
-**  Total - 45 hours**
+**Total - 45 hours**
 
