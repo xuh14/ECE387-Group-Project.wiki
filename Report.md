@@ -32,7 +32,7 @@ The main piece of equipment for this project in which the most information is dr
 
 2.) Accelerometer
 
-Within our project, the accelerometer is used in order calculate the time difference between when the user starts a rep versus when the rep is completed. This information is continually incremented in order to get an idea of how long it took the user to complete the sets. If the user is struggling to match the counts of the buzzer with the actual completed reps, the accelerometer will know this from a decrease in acceleration and an increase in the time required to complete the exercise. This time difference information allows us to create a letter based grade for the user once his or her sets are finished.
+Within our project, the accelerometer is used in order calculate the time difference between when the user starts a rep versus when the rep is completed. This information is continually incremented in order to get an idea of how long it took the user to complete the sets. If the user is struggling to match the counts of the buzzer with the actual completed reps, the accelerometer will know this from a decrease in acceleration and an increase in the time required to complete the exercise. This time difference information allows us to create a letter based grade for the user once his or her sets are finished. Lastly, the accelerometer is also used to calculate the angle at which the motion of the exercise is done, which factors into the final grade.
 
 ![](https://cdn.sparkfun.com/assets/learn_tutorials/2/4/9/mma8452q-hookup_bb.png)
 
@@ -49,3 +49,17 @@ The 16x2 Liquid Crystal Display is used to display various amount of information
 ![](https://github.com/xuh14/ECE387-Group-Project/blob/master/LCD.png)
 
 Lastly, a single LED is used and will blink when the user has passed the upper bound of the exercise motion and completed a repetition.
+
+
+**Cost**
+Arduino Uno - $12
+
+Ultrasonic Sensor - $5
+
+Accelerometer - $8
+
+4x4 Matrix Keypad - $6
+
+16x2 LCD Display - $10
+
+**Total Cost - $42**
