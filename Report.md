@@ -52,6 +52,7 @@ Lastly, a single LED is used and will blink when the user has passed the upper b
 
 
 **Cost**
+
 Arduino Uno - $12
 
 Ultrasonic Sensor - $5
