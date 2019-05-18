@@ -51,6 +51,9 @@ The 16x2 Liquid Crystal Display is used to display various amount of information
 Lastly, a single LED is used and will blink when the user has passed the upper bound of the exercise motion and completed a repetition.
 
 
+![](https://github.com/xuh14/ECE387-Group-Project/blob/master/Device_Actual.JPG?raw=true)
+
+
 **Cost**                       
 
 Arduino Uno - $12               
