@@ -1,4 +1,4 @@
-Introduction:
+**Introduction and Overview**
 
 
 People go to gym and exercise for muscle training or other specific tasks such as endurance training. From beginner weightlifter to advanced bodybuilder, it can be seen that  exercise can improve muscularity generally, but the exercise itself may not be efficient enough as certain muscle parts don't get enough stimulation for better growth. To solve this problem, it requires a tempo that is designed for specific exercise as well as making sure each rep has reached required level such as high or low bound position. 
@@ -49,4 +49,3 @@ The 16x2 Liquid Crystal Display is used to display various amount of information
 ![](https://github.com/xuh14/ECE387-Group-Project/blob/master/LCD.png)
 
 Lastly, a single LED is used and will blink when the user has passed the upper bound of the exercise motion and completed a repetition.
-
