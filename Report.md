@@ -77,6 +77,10 @@ Jumper Wires (50) - $5
 
 **Total - 45 hours**
 
+**Time Log**
+
+![](https://github.com/xuh14/ECE387-Group-Project/blob/master/Screen%20Shot%202019-05-18%20at%204.15.57%20AM.png?raw=true)
+
 
 **Design Diary**
 
