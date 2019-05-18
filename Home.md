@@ -11,6 +11,12 @@ Strength: 4/2/1
 Endurance: 6/2/1
 Hyportrathy: 2/2/1
 
+Third, time difference will be calculated from users time to reach top boundary with the expected time specified by the buzzer. So for 4/2/1 tempo, it will be calculated as the forth up count with the actual time user performs. Grade will be given based on time difference from each rep and set. It is implemented in a very simple way. Each exercise( ST, HY, or EN) are distributed evenly thus the output grade is the average of the three. For each set, we simply add all time difference for each exercise. From some test, people usually have around 0.5 - 1 s difference and thus when summing 12 reps, it will be a fair grade. Grade are displayed as standard letter grade from all colleges. 
+
+Forth, lcds and keypad are used for user input. It simply takes in how many set users want to perform and number of rep are defined by the program as well as the tempo. Reps are standard size 12. As result suggests from different users use our product, they said it does make muscle training more efficient and effective.
+
+
+
 
 
 The purpose of our design is to let people in gym do exercise in a more efficient way with our equipment named smart coach.
