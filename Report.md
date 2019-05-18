@@ -90,4 +90,7 @@ Jumper Wires (50) - $5
 
 7.) Testing and troubleshooting the device for additional problems by going to the rec center and testing the device (5/3 - 5/10)
 
+**Obstacles**
+
+One of the primary obstacles in the creation of this system was the ultrasonic sensor. Because the sensor uses ultrasonic sound waves to calculate a distance, having multiple other sources of noise in a room caused the accuracy of the measurements to be skewed. In addition, if the surface that the ultrasonic sensor was reading from wasn't mostly/completely flat, the distance would tend to be either too large or too small, making the calibration of the lower and upper bounds difficult.
 
