@@ -86,6 +86,8 @@ Jumper Wires (50) - $5
 
 5.) Implement a grading system, giving feedback to the user based on how long each set took to be completed and the quality of the set (4/14 - 4/24)
 
-6.) Use an LCD display to show important information to the user, such as 
+6.) Use an LCD display to show important information to the user, such as what types of exercises would like to be completed, the number of sets of each workout, when to start the workout, when to rest, and the grade received (4/25 - 5/2)
+
+7.) Testing and troubleshooting the device for additional problems by going to the rec center and testing the device (5/3 - 5/10)
 
 
