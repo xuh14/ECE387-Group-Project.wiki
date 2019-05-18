@@ -50,3 +50,5 @@ The 16x2 Liquid Crystal Display is used to display various amount of information
 
 ![](https://cdn.itead.cc/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/im120424005_1.jpg)
 
+Lastly, a single LED is used and will blink when the user has passed the upper bound of the exercise motion and completed a repetition.
+
