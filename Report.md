@@ -94,3 +94,13 @@ Jumper Wires (50) - $5
 
 One of the primary obstacles in the creation of this system was the ultrasonic sensor. Because the sensor uses ultrasonic sound waves to calculate a distance, having multiple other sources of noise in a room caused the accuracy of the measurements to be skewed. In addition, if the surface that the ultrasonic sensor was reading from wasn't mostly/completely flat, the distance would tend to be either too large or too small, making the calibration of the lower and upper bounds difficult.
 
+The structure of the device also became a concern. With the use of the Arduino Microcontroller, two sensors, an LCD display and a keypad, the device became quite large when it was finished. We were able to attach it to a bar for testing using some tape and some sponges, but this was not a long term solution and proved tedious to mount/unmount to a barbell.
+
+**Video Demo**
+
+
+
+
+**Conclusion**
+
+Overall, we are happy with the work we have put in and the results we have achieved. Our device works the way we originally intended it to, and we gave ourselves enough time to find problems and fix them before we needed to present our final device. Building a device like this has shown us how difficult it can be to engineer a working embedded system, no matter how simple or complex the idea/design is. If we did this project again, we would have most likely swapped the ultrasonic sensor for an IR sensor, as it would most likely provide more accurate distance readings without the hassle of worrying about outside forces skewing our calibration values. However, using the ultrasonic sensor did prove to be useful for our specific implementation.
