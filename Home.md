@@ -32,3 +32,8 @@ The main piece of equipment for this project in which the most information is dr
 
 ![](https://5.imimg.com/data5/QM/IE/MY-54265201/ultrasonic-sensor-500x500.jpg)
 
+2.) Accelerometer
+
+Within our project, the accelerometer is used in order calculate the time difference between when the user starts a rep versus when the rep is completed. This information is continually incremented in order to get an idea of how long it took the user to complete the sets. If the user is struggling to match the counts of the buzzer with the actual completed reps, the accelerometer will know this from a decrease in acceleration and an increase in the time required to complete the exercise. This time difference information allows us to create a letter based grade for the user once his or her sets are finished.
+
+![](https://www.makerfabs.com/image/cache/makerfabs/3-Axis%20Digital%20Accelerometer-%20ADXL346/3-Axis%20Digital%20Accelerometer-%20ADXL346_1-1000x750.JPG)
