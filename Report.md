@@ -26,7 +26,7 @@ Forth, lcds and keypad are used for user input. It simply takes in how many set 
 
 1.) UltraSonic Sensor
 
-The main piece of equipment for this project in which the most information is drawn from is the ultrasonic sensor. Using the sensor, the user can calibrate the upper and lower bounds of an exercise motion, for example the lower bound for the bench press is having the bar touch the user's chest, and the upper bound being the bar up in the air with the user's arms fully extended. In the actual project, the first thing the user will do is calibrate the upper and lower bounds of the exercise movement. Once the actual workout begins, the user must complete each rep by moving to the lower bound first, followed by the upper bound in order to complete a repetition of an exercise.
+The main piece of equipment for this project in which the most information is drawn from is the ultrasonic sensor. The sensor works by transmitting and receiving ultrasonic waves to calculate the distance between the sensor and a physical object. Using the sensor, the user can calibrate the upper and lower bounds of an exercise motion, for example the lower bound for the bench press is having the bar touch the user's chest, and the upper bound being the bar up in the air with the user's arms fully extended. In the actual project, the first thing the user will do is calibrate the upper and lower bounds of the exercise movement. Once the actual workout begins, the user must complete each rep by moving to the lower bound first, followed by the upper bound in order to complete a repetition of an exercise.
 
 ![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2013/11/ultrasonic-sensor-with-arduino-hc-sr04.jpg?ssl=1)
 
@@ -63,7 +63,9 @@ Accelerometer - $8
 
 16x2 LCD Display - $10
 
-**Total Cost - $42**
+Jumper Wires (50) - $5
+
+**Total Cost - $47**
 
 **Hours Completed**
 
@@ -74,4 +76,10 @@ Accelerometer - $8
  Xu Zhuo - 15
 
 **Total - 45 hours**
+
+
+**Design Diary**
+
+1.) Implement a way for the motion of a specific exercise, in our case the bench press, to be analyzed and recorded. For this we decided to use an ultrasonic sensor 
+
 
