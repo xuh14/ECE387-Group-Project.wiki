@@ -67,15 +67,7 @@ Jumper Wires (50) - $5
 
 **Total Cost - $47**
 
-**Hours Completed**
 
- Haoran Xu - 15
-
- Greg Pope - 15
-
- Xu Zhuo - 15
-
-**Total - 45 hours**
 
 **Time Log**
 
@@ -84,6 +76,16 @@ Jumper Wires (50) - $5
 
 **Design Diary**
 
-1.) Implement a way for the motion of a specific exercise, in our case the bench press, to be analyzed and recorded. For this we decided to use an ultrasonic sensor 
+1.) Implement a way for the motion of a specific exercise, in our case the bench press, to be analyzed and recorded. For this we decided to use an ultrasonic sensor which would calculate the distance between the beginning and end of a rep (3/4 - 3/16)
+
+2.) Implement a piezo buzzer to generate sounds that could be used to determine when the exercise would start, the number of counts up, the number of counts down, and the number of resting counts (3/17 - 3/23)
+
+3.) Use an accelerometer with Arduino's millis() function in order to determine the angle at which the motion of the exercise was completed, as well as the time used to complete each repetition (3/24 - 4/6)
+
+4.) Implement the keypad to allow the user to have a choice in the type of workout to be completed: strength, endurance, or hypertrophy, as well as inputting the number of sets of each workout type to be completed (4/7 - 4/13)
+
+5.) Implement a grading system, giving feedback to the user based on how long each set took to be completed and the quality of the set (4/14 - 4/24)
+
+6.) Use an LCD display to show important information to the user, such as 
 
 
