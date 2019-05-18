@@ -101,6 +101,10 @@ The structure of the device also became a concern. With the use of the Arduino M
 
 **Video Demo**
 
+Here is a video demo of our device on a barbell:
+
+[Link](https://www.youtube.com/watch?v=UjCXsxNpHbc&list=LLlbFd0xNvqM3GjUUfJgCgIg&index=2&t=214s)
+
 
 
 
